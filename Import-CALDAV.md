@@ -9,3 +9,31 @@ GET-Param.
 **Attention**
 
 Everyone with this link can see your individual calendar
+
+## Copy CALDAV-Link
+Go to [https://plan4ba.ba-leipzig.de](https://github.com/Plan4BA/Wiki/raw/master/Selection_376.png)
+
+and navigate to the "Links"-Section
+
+![Dashboard](https://github.com/Plan4BA/Wiki/raw/master/Selection_376.png)
+
+Copy the displayed CALDAV-Link
+
+![CALDAV-Link](https://github.com/Plan4BA/Wiki/raw/master/Selection_378.png)
+
+## Import to Google calendar
+
+go to [Google Calendar](https://google.com/calendar)
+
+and choose the option "import per URL"
+
+![Google Calendar](https://github.com/Plan4BA/Wiki/raw/master/Selection_379.png)
+
+then insert the copied Link into the textfield. 
+
+![URL](https://github.com/Plan4BA/Wiki/raw/master/Selection_380.png)
+
+**Notice**
+the webserver behind plan4ba will automatically redirect to https, you don't need
+to replace "http://" with "https://
+
