@@ -33,7 +33,10 @@ then insert the copied Link into the textfield.
 
 ![URL](https://github.com/Plan4BA/Wiki/raw/master/Selection_380.png)
 
+if you click on "add calendar" your lectures (and meals) should show up in your google calendar
+
 **Notice**
 the webserver behind plan4ba will automatically redirect to https, you don't need
 to replace "http://" with "https://
+
 
