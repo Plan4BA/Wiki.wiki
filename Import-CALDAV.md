@@ -7,4 +7,5 @@ This calendar is accessible through a HTTP-Link, with a **1-jear valid** token a
 GET-Param.
 
 **Attention**
+
 Everyone with this link can see your individual calendar
