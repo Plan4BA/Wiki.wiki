@@ -1,8 +1,9 @@
-# Plan4BA-Kalender in andere Kalender Services einbindenapps or services
+# Plan4BA-Kalender in andere Kalender Services einbinden
 ## Allgemeines
 CALDAV ist das Netzwerkprotkoll, basierend auf HTTP und WEBDAV, um Kalendereinträge zu verwalten.
 Plan4BA bietet eine einfache Schnittstelle, um die Campus-Dual Vorlesungen als individuellen 
-Plan anzuzeigen.
+Plan anzuzeigen. Dies geschieht über einen eindeutigen Link mit einem Token als GET-Parameter, der dann
+eine Antwort im iCAL-Format zurückliefert
 
 **Achtung**
 
@@ -22,18 +23,18 @@ Kopiere dann den eingeblendeten CALDAV-Link
 
 Gehe auf [Google Calendar](https://google.com/calendar)
 
-und wähle den Punkt ""
+und wähle den Punkt "Per URL"
 
 ![Google Calendar](https://github.com/Plan4BA/Wiki/raw/master/Selection_379.png)
 
-then insert the copied link into the textfield. 
+dann füge den kopierten CALDAV-Link in das Textfeld ein
 
 ![URL](https://github.com/Plan4BA/Wiki/raw/master/Selection_380.png)
 
-if you click on "add calendar" your lectures (and meals) should show up in your google calendar
+Wenn du jetzt auf "Kalender hinzufügen" klickst, dann sollte dein Stundenplan im Google Kalender angezeigt werden
 
-**Notice**
-the webserver behind plan4ba will automatically redirect to https, you don't need
-to replace "http://" with "https://
+**Hinweis**
+Der Webserver hinter Plan4BA leitet automatisch von HTTP auf HTTPS weiter. Du brauchst
+also nicht "http://" durch "https://" ersetzen
 
 
