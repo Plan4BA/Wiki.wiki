@@ -34,7 +34,7 @@ dann füge den kopierten CALDAV-Link in das Textfeld ein
 Wenn du jetzt auf "Kalender hinzufügen" klickst, dann sollte dein Stundenplan im Google Kalender angezeigt werden
 
 **Hinweis**
-Der Webserver hinter Plan4BA leitet automatisch von HTTP auf HTTPS weiter. Du brauchst
+Der Webserver hinter Plan4BA leitet automatisch von HTTP auf HTTPS weiter, du brauchst
 also nicht "http://" durch "https://" ersetzen
 
 
