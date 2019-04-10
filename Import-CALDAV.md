@@ -3,7 +3,7 @@
 CALDAV is a network protocal based on HTTP and WEBDAV, so access calendar entries.
 Plan4BA has a simple interface to access all of the current lectures.
 Every user hat it's own individual calendar with different lecture and exams.
-This calendar is accessible through a HTTP-Link, with a **1-jear valid** token as 
+This calendar is accessible through a HTTP-Link, with a **1-year valid** token as 
 GET-Param.
 
 **Attention**
