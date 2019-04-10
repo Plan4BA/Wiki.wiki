@@ -11,9 +11,7 @@ GET-Param.
 Everyone with this link can see your individual calendar
 
 ## Copy CALDAV-Link
-Go to [https://plan4ba.ba-leipzig.de](https://github.com/Plan4BA/Wiki/raw/master/Selection_376.png)
-
-and navigate to the "Links"-Section
+Go to [https://plan4ba.ba-leipzig.de](https://plan4ba.ba-leipzig.de) and navigate to the "Links"-Section
 
 ![Dashboard](https://github.com/Plan4BA/Wiki/raw/master/Selection_376.png)
 
